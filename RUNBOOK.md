@@ -19,6 +19,10 @@ export CONSUL_HTTP_SSL_VERIFY=false
 # Notice that Consul services exist
 consul catalog services
 
+# Prepare HashiCorp Helm repo
+helm repo add hashicorp https://helm.releases.hashicorp.com
+helm repo update
+
 # DATA PLANE TIME
 
 # Upgrade Consul to enable data plane metrics
